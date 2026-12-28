@@ -14,6 +14,7 @@ cask "shiori" do
   end
 
   depends_on arch: :arm64
+  depends_on macos: :golden_gate
 
   app "Shiori.app"
 
