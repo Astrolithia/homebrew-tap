@@ -17,13 +17,13 @@ cask "shiori" do
 
   app "Shiori.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args:         ["-dr", "com.apple.quarantine", "#{appdir}/Shiori.app"],
-                   must_succeed: false
-    system_command "/usr/bin/touch",
-                   args:         ["#{appdir}/Shiori.app"],
-                   must_succeed: false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:         ["-dr", "com.apple.quarantine", "{{appdir}}/Shiori.app"],
+        must_succeed: false
+    run "/usr/bin/touch",
+        args:         ["{{appdir}}/Shiori.app"],
+        must_succeed: false
   end
 
   zap trash: [
