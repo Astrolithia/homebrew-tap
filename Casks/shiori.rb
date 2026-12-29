@@ -1,6 +1,6 @@
 cask "shiori" do
-  version "2.2.0"
-  sha256 "54c3e3966fdae422634724922d767130c1204228e45126786be440087028cfcc"
+  version "2.2.1"
+  sha256 "bcb4bf1515f6c61fdd5a9ea7a9f57f3765f16712ecf152b5cf692c8c24fa57bc"
 
   url "https://github.com/Astrolithia/Shiori/releases/download/shiori-v#{version}/Shiori-#{version}-macOS.dmg"
   name "Shiori"
