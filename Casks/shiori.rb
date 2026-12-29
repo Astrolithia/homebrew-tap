@@ -1,11 +1,11 @@
 cask "shiori" do
-  version "1.34.0"
-  sha256 "529e93271481a60079c9d18607163c866e324e5b6d8c7c4affd9e83423ce3884"
+  version "2.0.0"
+  sha256 "309bc5b382189a8f327ec00850fbefc68dbdeee4ef9dcdaee41d93c7b10d81c1"
 
-  url "https://github.com/Astrolithia/Aidoku/releases/download/shiori-v#{version}/Shiori-#{version}-macOS.dmg"
+  url "https://github.com/Astrolithia/Shiori/releases/download/shiori-v#{version}/Shiori-#{version}-macOS.dmg"
   name "Shiori"
-  desc "Comic and novel reader for macOS based on Aidoku"
-  homepage "https://github.com/Astrolithia/Aidoku"
+  desc "Comic and novel reader for macOS"
+  homepage "https://github.com/Astrolithia/Shiori"
 
   livecheck do
     url :url
@@ -28,6 +28,6 @@ cask "shiori" do
   end
 
   zap trash: [
-    "~/Library/Containers/com.astrolithia.AidokuMac",
+    "~/Library/Containers/com.astrolithia.ShioriMac",
   ]
 end
